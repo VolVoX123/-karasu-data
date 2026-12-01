@@ -116,7 +116,12 @@
     "data/2026-11-30-part1.csv",
     "data/2026-11-30-part2.csv",
     "data/2026-11-30-part3.csv",
-    "data/2026-11-30-part4.csv"
+    "data/2026-11-30-part4.csv",
+    "data/2026-12-01-part1.csv",
+    "data/2026-12-01-part2.csv",
+    "data/2026-12-01-part3.csv",
+    "data/2026-12-01-part4.csv",
+    "data/2026-12-01-part5.csv"
   ],
-  "updated": "2026-11-30"
+  "updated": "2026-12-01"
 }
