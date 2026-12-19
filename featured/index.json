@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
   "publication_status": "published",
-  "generated_at": "2026-12-19T13:09:14+09:00",
-  "published_at": "2026-12-19T13:09:33+09:00",
-  "last_snapshot_at": "2026-12-19T13:07:03+09:00",
+  "generated_at": "2026-12-19T21:11:34+09:00",
+  "published_at": "2026-12-19T21:11:43+09:00",
+  "last_snapshot_at": "2026-12-19T21:06:15+09:00",
   "last_result_check_at": "2026-12-19T06:25:44+09:00",
   "files": [
     {
       "name": "item_results.csv",
-      "rows": 2520,
-      "sha256": "45482ad6fe4b92b9d6fc76999f18b2ecb805156e4a82483fe5369ec47c65702d"
+      "rows": 2531,
+      "sha256": "5e348e72f7219f6468df11be60d4fe16188e7e814829837f9a73c5c3fc1eed61"
     },
     {
       "name": "snapshot_runs.csv",
-      "rows": 69,
-      "sha256": "da00efa99c3ab4edd381a0ec9a7923df3385fe151d5cd8282ff221a52bf24ad6"
+      "rows": 70,
+      "sha256": "87ae84c11174c0ee3fd75ac3a0a23dd76ac515f749bffb0b23f20187d30ace8b"
     },
     {
       "name": "snapshots/2026-11-26.csv",
@@ -133,8 +133,8 @@
     },
     {
       "name": "snapshots/2026-12-19.csv",
-      "rows": 200,
-      "sha256": "7c14e54c4b0cbe18c72c20147a42989164cc0025f0b072f1f3f5c953eed5fb7e"
+      "rows": 300,
+      "sha256": "5700253f9a63591c7d63e58e1c96dac199e418c53ab5a9ea1a28bb1f71950d6f"
     }
   ]
 }
